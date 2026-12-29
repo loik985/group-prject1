@@ -1,1 +1,1 @@
-# group-prject1
+# ProjectFriends
